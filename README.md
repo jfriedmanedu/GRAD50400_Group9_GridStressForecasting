@@ -71,7 +71,7 @@ Before cloning or running the notebooks, verify that Git, Git LFS, and Python 3.
 
 ```bash
 git lfs install
-git clone <YOUR_PRIVATE_REPO_URL>
+git clone https://github.com/jfriedmanedu/GRAD50400_Group9_GridStressForecasting.git
 cd GRAD50400_Group9_GridStressForecasting
 git lfs pull
 ```
@@ -184,7 +184,7 @@ All exported tables (`.csv`), figures (`fig01_*.png` through `fig13_*.png`), and
 This directory is already initialized on branch `main` with `.gitignore` and Git LFS tracking configured. Once you create an empty private repository on GitHub (do not initialize it with a README or `.gitignore` on GitHub), link and push it from the repository root:
 
 ```bash
-git remote add origin https://github.com/<YOUR_USERNAME>/<YOUR_PRIVATE_REPO>.git
+git remote add origin https://github.com/jfriedmanedu/GRAD50400_Group9_GridStressForecasting.git
 git push -u origin main
 ```
 
