@@ -112,7 +112,7 @@ Install PyTorch matching your local CUDA driver from [pytorch.org](https://pytor
 pip install "lightgbm==4.6.0" scikit-learn optuna shap joblib lightning pytorch-forecasting
 ```
 
-**Important setup note for `SubGroupA_ModelingAndEvaluation.ipynb`:** Cell 2 of that notebook contains a semicolon-separated inline magic command (`%pip install matplotlib; numpy; pandas; ...`). Depending on the shell backend, pip can misinterpret the semicolons. Install the dependencies via your terminal first using the commands above, then skip Cell 2 and begin execution at Cell 3.
+If dependencies are already installed via the commands above, you can skip the `%pip install` setup cells when running the notebooks.
 
 ---
 
@@ -152,7 +152,7 @@ Pre-built outputs (`integrated_grid_weather_2021_2024_clean.csv`, `integrated_gr
 
 This notebook trains and evaluates the global day-ahead `TemporalFusionTransformer` predicting continuous `Net_Load_MW` across all seven balancing authorities, along with baseline comparisons (`Lag24`, `Lag168`, `EIA_Forecast`), Winter Storm Uri out-of-sample checks, midday solar concept drift diagnostics, Variable Selection Network (VSN) and attention extraction, peer-review ablations, and a post-hoc three-model SWA capacity ensemble (`h=32`, `h=64`, `h=96`).
 
-Before running from Cell 3 onward (skipping Cell 2), review the configuration flags in Cell 3:
+Before running the notebook, review the configuration flags in Cell 3 (skip Cell 2 if packages are already installed in your environment):
 
 * `LOAD_FROM_CHECKPOINT = True` (default): Reloads the 9 pre-trained `.pt` weights from `outputs/subgroup_a_tft/checkpoints/` (`global_tft_2021_2023_final_weights.pt`, `refined_tft_h32.pt`, `refined_tft_h64.pt`, `refined_tft_h96.pt`, and the peer-review/Uri checkpoints) to regenerate evaluations and figures quickly without repeating the 10.5-hour training run.
 * `FAST_DEV_RUN = False`: Set to `True` to run a fast 2-epoch smoke test (`N_OPTUNA_TRIALS` remains active unless lowered) before committing to a full refit.
