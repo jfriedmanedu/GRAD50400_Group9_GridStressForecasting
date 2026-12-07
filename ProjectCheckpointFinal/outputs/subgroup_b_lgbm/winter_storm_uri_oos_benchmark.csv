@@ -1,0 +1,5 @@
+Slice,Rows,Stress_Events,Positive_Rate_Pct,Recall,FPR,Precision,F1,PR_AUC,Brier,ECE,TP,FN,FP,TN,Window,Label_Definition
+Core_Feb15_18_CST_UTC_Raw_Q95_Label,96,3,3.12,0.0,0.129,0.0,0.0,0.0585,0.1304,0.1867,0,3,12,81,Core_Feb15_18_CST_UTC,Raw_Q95_Label
+Core_Feb15_18_CST_UTC_Adjusted_Forced_LoadShed_Label,96,96,100.0,0.125,,1.0,0.2222,,0.6782,0.7825,12,84,0,0,Core_Feb15_18_CST_UTC,Adjusted_Forced_LoadShed_Label
+Broad_Feb08_22_CST_UTC_Raw_Q95_Label,360,26,7.22,0.0,0.0359,0.0,0.0,0.2149,0.078,0.0584,0,26,12,322,Broad_Feb08_22_CST_UTC,Raw_Q95_Label
+Broad_Feb08_22_CST_UTC_Adjusted_Forced_LoadShed_Label,360,184,51.11,0.0652,0.0,1.0,0.1224,0.7734,0.3924,0.4174,12,172,0,176,Broad_Feb08_22_CST_UTC,Adjusted_Forced_LoadShed_Label

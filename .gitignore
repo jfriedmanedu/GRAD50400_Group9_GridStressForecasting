@@ -1,0 +1,30 @@
+# Python bytecode and packaging artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter and IPython checkpoints
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Transcripts (prevent accidental commits)
+*transcript*.jsonl
+*transcript*.json
+transcript*
+
+# OS and IDE artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Temporary download files
+*.tmp

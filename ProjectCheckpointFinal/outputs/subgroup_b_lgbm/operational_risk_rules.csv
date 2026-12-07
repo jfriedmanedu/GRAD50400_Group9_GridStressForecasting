@@ -1,0 +1,6 @@
+Operational_Feature,Alert_Median,Alert_P25,Alert_P75,Normal_Median,Normal_P75
+Demand_Forecast_MW_Ratio_Q95,1.181,1.098,1.279,0.793,0.885
+Net_Load_Lag24_Ratio_Q95,1.081,1.015,1.155,0.662,0.766
+Temperature_F,83.0,77.0,88.0,59.333,71.0
+Cooling_Degree_Hours,18.0,12.0,23.0,0.0,6.0
+Heating_Degree_Hours,0.0,0.0,0.0,5.667,19.0

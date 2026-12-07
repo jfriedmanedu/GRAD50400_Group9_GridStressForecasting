@@ -1,0 +1,16 @@
+Slice,Model,N_Hours,Mean_Actual_MW,R2,RMSE_MW,NRMSE_Pct,MAE_MW,Bias_MW,Pass_R2_070,Pass_NRMSE_10,Delta_RMSE_vs_Orig_MW
+Normal_Net_Load,Original Global TFT,58616,34823.32,0.9787,3915.54,11.24,2651.73,216.95,True,False,0.0
+Normal_Net_Load,Refined Single (h=32),58616,34823.32,0.9762,4139.85,11.89,2761.2,67.84,True,False,224.31
+Normal_Net_Load,Refined Ensemble (3x),58616,34823.32,0.9825,3549.41,10.19,2357.64,257.13,True,False,-366.13
+High_Net_Load_Q95,Original Global TFT,2655,57739.22,0.9936,3166.37,5.48,2263.65,-799.13,True,True,0.0
+High_Net_Load_Q95,Refined Single (h=32),2655,57739.22,0.9736,6431.86,11.14,4246.46,-3859.15,True,False,3265.49
+High_Net_Load_Q95,Refined Ensemble (3x),2655,57739.22,0.988,4342.16,7.52,3056.4,-2693.21,True,True,1175.79
+Normal_Weather,Original Global TFT,56611,34746.33,0.979,3865.13,11.12,2619.47,121.85,True,False,0.0
+Normal_Weather,Refined Single (h=32),56611,34746.33,0.9751,4204.92,12.1,2792.46,-17.06,True,False,339.79
+Normal_Weather,Refined Ensemble (3x),56611,34746.33,0.9821,3567.1,10.27,2375.29,183.14,True,False,-298.03
+Extreme_Cold_Q05,Original Global TFT,2105,44873.44,0.9841,4271.9,9.52,2820.44,-365.19,True,True,0.0
+Extreme_Cold_Q05,Refined Single (h=32),2105,44873.44,0.9856,4067.98,9.07,2735.7,-465.01,True,True,-203.92
+Extreme_Cold_Q05,Refined Ensemble (3x),2105,44873.44,0.9884,3650.31,8.13,2370.12,-215.18,True,True,-621.59
+Extreme_Heat_Q95,Original Global TFT,2555,52061.91,0.9899,4013.3,7.71,2824.14,1747.73,True,True,0.0
+Extreme_Heat_Q95,Refined Single (h=32),2555,52061.91,0.9808,5547.18,10.65,3632.88,-1692.75,True,False,1533.88
+Extreme_Heat_Q95,Refined Ensemble (3x),2555,52061.91,0.9902,3963.71,7.61,2682.38,-780.04,True,True,-49.59

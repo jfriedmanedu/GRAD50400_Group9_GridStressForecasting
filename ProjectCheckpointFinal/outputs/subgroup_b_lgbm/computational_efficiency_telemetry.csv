@@ -1,0 +1,10 @@
+Stage,Elapsed_Sec,Elapsed_Min,Device_Mode,Accelerator,Device
+Optuna_CV_Search_and_Nested_Calibration,3234.343,53.906,auto,gpu,NVIDIA GeForce RTX 5070 Ti
+Final_LGBM_Refit_2021_2023,15.723,0.262,auto,gpu,NVIDIA GeForce RTX 5070 Ti
+Winter_Storm_Uri_OOS_Fit,26.767,0.446,auto,gpu,NVIDIA GeForce RTX 5070 Ti
+Exact_TreeSHAP_Attribution_2024,3.127,0.052,auto,gpu,NVIDIA GeForce RTX 5070 Ti
+PeerReview_Recency_CV_Selection,63.855,1.064,auto,gpu,NVIDIA GeForce RTX 5070 Ti
+PeerReview_Recency_Refit_2021_2023,103.532,1.726,auto,gpu,NVIDIA GeForce RTX 5070 Ti
+PeerReview_Wind_Ablation_Refit_2021_2023,102.804,1.713,auto,gpu,NVIDIA GeForce RTX 5070 Ti
+Holdout_2024_Inference_and_Baselines,0.255,0.004,auto,gpu,NVIDIA GeForce RTX 5070 Ti
+TOTAL,3550.406,59.173,auto,gpu,NVIDIA GeForce RTX 5070 Ti

@@ -1,0 +1,4 @@
+Half_Life,Half_Life_Years,Mean_Late_CV_PR_AUC,Mean_Late_CV_Brier
+Uniform,,0.9698,0.0116
+1.5_yr,1.5,0.9704,0.0112
+1.0_yr,1.0,0.9705,0.0111

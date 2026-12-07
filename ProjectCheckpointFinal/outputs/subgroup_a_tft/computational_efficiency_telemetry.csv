@@ -1,0 +1,20 @@
+Stage,Elapsed_Sec,Elapsed_Min,Accelerator,Precision,Device,Model_Parameters,Artifact_Dir_MB
+Optuna_Chronological_CV_Tuning,19894.61,331.577,gpu,bf16-mixed,NVIDIA GeForce RTX 5070 Ti,142536,21.221
+Final_Global_TFT_Refit_2021_2023,2372.869,39.548,gpu,bf16-mixed,NVIDIA GeForce RTX 5070 Ti,142536,21.221
+PeerReview_Wind_Ablation_Fit,2115.861,35.264,gpu,bf16-mixed,NVIDIA GeForce RTX 5070 Ti,142536,21.221
+PeerReview_Quantile_2024_Fit,2226.778,37.113,gpu,bf16-mixed,NVIDIA GeForce RTX 5070 Ti,142536,21.221
+PeerReview_Quantile_Uri_OOS_Fit,844.358,14.073,gpu,bf16-mixed,NVIDIA GeForce RTX 5070 Ti,142536,21.221
+PeerReview_Recency_HL_1.5yr_Fit,2282.988,38.05,gpu,bf16-mixed,NVIDIA GeForce RTX 5070 Ti,142536,21.221
+Winter_Storm_Uri_OOS_Check,846.772,14.113,gpu,bf16-mixed,NVIDIA GeForce RTX 5070 Ti,142536,21.221
+Holdout_2024_Inference_All_BAs,2.133,0.036,gpu,bf16-mixed,NVIDIA GeForce RTX 5070 Ti,142536,21.221
+Holdout_2024_Inference_CISO,0.379,0.006,gpu,bf16-mixed,NVIDIA GeForce RTX 5070 Ti,142536,21.221
+Holdout_2024_Inference_ERCO,0.398,0.007,gpu,bf16-mixed,NVIDIA GeForce RTX 5070 Ti,142536,21.221
+Holdout_2024_Inference_ISNE,0.391,0.007,gpu,bf16-mixed,NVIDIA GeForce RTX 5070 Ti,142536,21.221
+Holdout_2024_Inference_MISO,0.388,0.006,gpu,bf16-mixed,NVIDIA GeForce RTX 5070 Ti,142536,21.221
+Holdout_2024_Inference_NYIS,0.397,0.007,gpu,bf16-mixed,NVIDIA GeForce RTX 5070 Ti,142536,21.221
+Holdout_2024_Inference_PJM,0.412,0.007,gpu,bf16-mixed,NVIDIA GeForce RTX 5070 Ti,142536,21.221
+Holdout_2024_Inference_SWPP,0.407,0.007,gpu,bf16-mixed,NVIDIA GeForce RTX 5070 Ti,142536,21.221
+PostHoc_Refined_TFT_h32,1940.266,32.338,gpu,bf16-mixed,NVIDIA GeForce RTX 5070 Ti,142536,21.221
+PostHoc_Refined_TFT_h64,2317.963,38.633,gpu,bf16-mixed,NVIDIA GeForce RTX 5070 Ti,142536,21.221
+PostHoc_Refined_TFT_h96,2776.876,46.281,gpu,bf16-mixed,NVIDIA GeForce RTX 5070 Ti,142536,21.221
+TOTAL,37624.246,627.071,gpu,bf16-mixed,NVIDIA GeForce RTX 5070 Ti,142536,21.221

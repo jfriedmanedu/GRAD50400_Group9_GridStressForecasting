@@ -1,0 +1,6 @@
+Stage,N_Hours,Mean_Actual_MW,R2,RMSE_MW,NRMSE_Pct,MAE_MW,Bias_MW,Pass_R2_070,Pass_NRMSE_10
+Original Locked Global TFT (h=32),61271,35816.31,0.9806,3886.08,10.85,2634.91,172.92,True,False
+Refined Single TFT (h=32: +Proxies +Per-BA MW Scaling),61271,35816.31,0.9766,4264.77,11.91,2825.56,-102.32,True,False
+Refined Single TFT (h=64),61271,35816.31,0.9799,3952.53,11.04,2576.13,140.09,True,False
+Refined Single TFT (h=96),61271,35816.31,0.9792,4026.42,11.24,2665.51,350.1,True,False
+"Refined 3-Model Capacity Ensemble (h=32/64/96, SWA)",61271,35816.31,0.9835,3587.39,10.02,2387.91,129.29,True,False

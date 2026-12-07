@@ -1,0 +1,3 @@
+Storm_Subgroup,Hours,Predicted_Stress_Hours,Alert_Rate_Pct,Mean_Pred_Prob,Mean_LoadShed_Gap_MW,Raw_Q95_Events,Adj_LoadShed_Events
+Forced_LoadShed_Gap_GT_5000MW,159,12,7.55,0.1428,12571.5,1,159
+Non_LoadShed_Storm_Hours,201,0,0.0,0.055,-1710.9,25,25

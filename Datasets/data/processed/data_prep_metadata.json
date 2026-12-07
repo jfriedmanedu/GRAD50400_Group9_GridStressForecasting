@@ -1,0 +1,492 @@
+{
+  "pipeline_version": "2.2.0",
+  "temporal_coverage_local_dates": {
+    "start": "2021-01-01",
+    "end": "2024-12-31"
+  },
+  "split_and_threshold_policy": "Deferred to downstream modeling phase (unified 2021-2024 panel exported without pre-assigned splits or pre-fitted Q95 stress labels)",
+  "winter_storm_uri_special_handling": false,
+  "row_counts": {
+    "clean_audit_rows": 245448,
+    "modeling_rows": 245424,
+    "dropped_targetless_ciso_outage_rows": 24
+  },
+  "column_count": 85,
+  "ba_physical_caps_mw": {
+    "ERCO": 110000.0,
+    "CISO": 70000.0,
+    "PJM": 200000.0,
+    "MISO": 150000.0,
+    "NYIS": 45000.0,
+    "ISNE": 35000.0,
+    "SWPP": 80000.0
+  },
+  "ba_has_metered_solar": {
+    "CISO": true,
+    "ERCO": true,
+    "ISNE": true,
+    "MISO": true,
+    "NYIS": false,
+    "PJM": true,
+    "SWPP": true
+  },
+  "eia_reference_tables": {
+    "workbook": "EIA930_Reference_Tables.xlsx",
+    "sheets": [
+      "BAs",
+      "Regions",
+      "BA Subregions",
+      "BA Connections",
+      "Energy Sources",
+      "Date Energy Sources Available",
+      "Notes"
+    ],
+    "target_ba_metadata": {
+      "CISO": {
+        "ba_name": "California Independent System Operator",
+        "time_zone": "Pacific",
+        "region_code": "CAL",
+        "region_name": "California",
+        "new_energy_sources_date": "Not yet able to report new sources"
+      },
+      "ERCO": {
+        "ba_name": "Electric Reliability Council of Texas, Inc.",
+        "time_zone": "Central",
+        "region_code": "TEX",
+        "region_name": "Texas",
+        "new_energy_sources_date": "2024-10-23"
+      },
+      "ISNE": {
+        "ba_name": "ISO New England",
+        "time_zone": "Eastern",
+        "region_code": "NE",
+        "region_name": "New England",
+        "new_energy_sources_date": "2024-11-06"
+      },
+      "MISO": {
+        "ba_name": "Midcontinent Independent System Operator, Inc.",
+        "time_zone": "Eastern",
+        "region_code": "MIDW",
+        "region_name": "Midwest",
+        "new_energy_sources_date": "2025-01-15"
+      },
+      "NYIS": {
+        "ba_name": "New York Independent System Operator",
+        "time_zone": "Eastern",
+        "region_code": "NY",
+        "region_name": "New York",
+        "new_energy_sources_date": "Not yet able to report new sources"
+      },
+      "PJM": {
+        "ba_name": "PJM Interconnection, LLC",
+        "time_zone": "Eastern",
+        "region_code": "MIDA",
+        "region_name": "Mid-Atlantic",
+        "new_energy_sources_date": "Not yet able to report new sources"
+      },
+      "SWPP": {
+        "ba_name": "Southwest Power Pool",
+        "time_zone": "Central",
+        "region_code": "CENT",
+        "region_name": "Central",
+        "new_energy_sources_date": "Not yet able to report new sources"
+      }
+    }
+  },
+  "station_assignments": {
+    "72243012960": {
+      "station_id": "72243012960",
+      "station_name": "HOUSTON INTERCONTINENTAL AIRPORT, TX US",
+      "isd_name": "G BUSH INTERCONTINENTAL AP/HOUSTON AP",
+      "state": "TX",
+      "lat": 29.984,
+      "lon": -95.361,
+      "utc_offset_hours": 6,
+      "assigned_ba": "ERCO",
+      "matched_target_bas": [
+        "ERCO",
+        "MISO"
+      ],
+      "enclosing_hifld_areas": [
+        "MIDCONTINENT INDEPENDENT TRANSMISSION SYSTEM OPERATOR, INC..",
+        "ELECTRIC RELIABILITY COUNCIL OF TEXAS, INC."
+      ],
+      "assignment_method": "overlap_resolved (ERCO,MISO)",
+      "boundary_dist_deg": 0.0
+    },
+    "72253012921": {
+      "station_id": "72253012921",
+      "station_name": "SAN ANTONIO INTERNATIONAL AIRPORT, TX US",
+      "isd_name": "SAN ANTONIO INTERNATIONAL AIRPORT",
+      "state": "TX",
+      "lat": 29.544,
+      "lon": -98.484,
+      "utc_offset_hours": 6,
+      "assigned_ba": "ERCO",
+      "matched_target_bas": [
+        "ERCO"
+      ],
+      "enclosing_hifld_areas": [
+        "ELECTRIC RELIABILITY COUNCIL OF TEXAS, INC."
+      ],
+      "assignment_method": "exact_polygon",
+      "boundary_dist_deg": 0.0
+    },
+    "72259003927": {
+      "station_id": "72259003927",
+      "station_name": "DAL FTW WSCMO AIRPORT, TX US",
+      "isd_name": "DALLAS/FT WORTH INTERNATIONAL AP",
+      "state": "TX",
+      "lat": 32.897,
+      "lon": -97.022,
+      "utc_offset_hours": 6,
+      "assigned_ba": "ERCO",
+      "matched_target_bas": [
+        "ERCO"
+      ],
+      "enclosing_hifld_areas": [
+        "ELECTRIC RELIABILITY COUNCIL OF TEXAS, INC."
+      ],
+      "assignment_method": "exact_polygon",
+      "boundary_dist_deg": 0.0
+    },
+    "72295023174": {
+      "station_id": "72295023174",
+      "station_name": "LOS ANGELES INTERNATIONAL AIRPORT, CA US",
+      "isd_name": "LOS ANGELES INTERNATIONAL AIRPORT",
+      "state": "CA",
+      "lat": 33.938,
+      "lon": -118.387,
+      "utc_offset_hours": 8,
+      "assigned_ba": "CISO",
+      "matched_target_bas": [],
+      "enclosing_hifld_areas": [
+        "LOS ANGELES DEPARTMENT OF WATER AND POWER"
+      ],
+      "assignment_method": "enclave_nearest_fallback (inside LOS ANGELES DEPARTMENT OF WATER AND POWER)",
+      "boundary_dist_deg": 0.00717
+    },
+    "72405013743": {
+      "station_id": "72405013743",
+      "station_name": "WASHINGTON REAGAN NATIONAL AIRPORT, VA US",
+      "isd_name": "RONALD REAGAN WASHINGTON NATL AP",
+      "state": "VA",
+      "lat": 38.847,
+      "lon": -77.035,
+      "utc_offset_hours": 5,
+      "assigned_ba": "PJM",
+      "matched_target_bas": [
+        "PJM"
+      ],
+      "enclosing_hifld_areas": [
+        "PJM INTERCONNECTION, LLC"
+      ],
+      "assignment_method": "exact_polygon",
+      "boundary_dist_deg": 0.0
+    },
+    "72408013739": {
+      "station_id": "72408013739",
+      "station_name": "PHILADELPHIA INTERNATIONAL AIRPORT, PA US",
+      "isd_name": "PHILADELPHIA INTERNATIONAL AIRPORT",
+      "state": "PA",
+      "lat": 39.873,
+      "lon": -75.227,
+      "utc_offset_hours": 5,
+      "assigned_ba": "PJM",
+      "matched_target_bas": [
+        "PJM"
+      ],
+      "enclosing_hifld_areas": [
+        "PJM INTERCONNECTION, LLC"
+      ],
+      "assignment_method": "exact_polygon",
+      "boundary_dist_deg": 0.0
+    },
+    "72438093819": {
+      "station_id": "72438093819",
+      "station_name": "INDIANAPOLIS INTERNATIONAL AIRPORT, IN US",
+      "isd_name": "INDIANAPOLIS INTERNATIONAL AIRPORT",
+      "state": "IN",
+      "lat": 39.725,
+      "lon": -86.282,
+      "utc_offset_hours": 5,
+      "assigned_ba": "MISO",
+      "matched_target_bas": [
+        "MISO"
+      ],
+      "enclosing_hifld_areas": [
+        "MIDCONTINENT INDEPENDENT TRANSMISSION SYSTEM OPERATOR, INC.."
+      ],
+      "assignment_method": "exact_polygon",
+      "boundary_dist_deg": 0.0
+    },
+    "72446003947": {
+      "station_id": "72446003947",
+      "station_name": "KANSAS CITY INTERNATIONAL AIRPORT, MO US",
+      "isd_name": "KANSAS CITY INTERNATIONAL AIRPORT",
+      "state": "MO",
+      "lat": 39.297,
+      "lon": -94.731,
+      "utc_offset_hours": 6,
+      "assigned_ba": "SWPP",
+      "matched_target_bas": [
+        "SWPP"
+      ],
+      "enclosing_hifld_areas": [
+        "SOUTHWEST POWER POOL",
+        "ASSOCIATED ELECTRIC COOPERATIVE, INC."
+      ],
+      "assignment_method": "exact_polygon",
+      "boundary_dist_deg": 0.0
+    },
+    "72483023232": {
+      "station_id": "72483023232",
+      "station_name": "SACRAMENTO AIRPORT ASOS, CA US",
+      "isd_name": "SACRAMENTO EXECUTIVE AIRPORT",
+      "state": "CA",
+      "lat": 38.507,
+      "lon": -121.496,
+      "utc_offset_hours": 8,
+      "assigned_ba": "CISO",
+      "matched_target_bas": [
+        "CISO"
+      ],
+      "enclosing_hifld_areas": [
+        "WESTERN AREA POWER ADMINISTRATION - DESERT SOUTHWEST REGION",
+        "CALIFORNIA INDEPENDENT SYSTEM OPERATOR",
+        "BALANCING AUTHORITY OF NORTHERN CALIFORNIA"
+      ],
+      "assignment_method": "exact_polygon",
+      "boundary_dist_deg": 0.0
+    },
+    "72494023234": {
+      "station_id": "72494023234",
+      "station_name": "SAN FRANCISCO INTERNATIONAL AIRPORT, CA US",
+      "isd_name": "SAN FRANCISCO INTERNATIONAL AIRPORT",
+      "state": "CA",
+      "lat": 37.62,
+      "lon": -122.366,
+      "utc_offset_hours": 8,
+      "assigned_ba": "CISO",
+      "matched_target_bas": [
+        "CISO"
+      ],
+      "enclosing_hifld_areas": [
+        "CALIFORNIA INDEPENDENT SYSTEM OPERATOR"
+      ],
+      "assignment_method": "exact_polygon",
+      "boundary_dist_deg": 0.0
+    },
+    "72503014732": {
+      "station_id": "72503014732",
+      "station_name": "LAGUARDIA AIRPORT, NY US",
+      "isd_name": "LA GUARDIA AIRPORT",
+      "state": "NY",
+      "lat": 40.779,
+      "lon": -73.88,
+      "utc_offset_hours": 5,
+      "assigned_ba": "NYIS",
+      "matched_target_bas": [
+        "NYIS"
+      ],
+      "enclosing_hifld_areas": [
+        "NEW YORK INDEPENDENT SYSTEM OPERATOR"
+      ],
+      "assignment_method": "exact_polygon",
+      "boundary_dist_deg": 0.0
+    },
+    "72509014739": {
+      "station_id": "72509014739",
+      "station_name": "BOSTON LOGAN INTERNATIONAL AIRPORT, MA US",
+      "isd_name": "GEN E L LOGAN INTERNATIONAL AIRPORT",
+      "state": "MA",
+      "lat": 42.361,
+      "lon": -71.01,
+      "utc_offset_hours": 5,
+      "assigned_ba": "ISNE",
+      "matched_target_bas": [
+        "ISNE"
+      ],
+      "enclosing_hifld_areas": [
+        "ISO NEW ENGLAND INC."
+      ],
+      "assignment_method": "exact_polygon",
+      "boundary_dist_deg": 0.0
+    },
+    "72518014735": {
+      "station_id": "72518014735",
+      "station_name": "ALBANY INTERNATIONAL AIRPORT, NY US",
+      "isd_name": "ALBANY INTERNATIONAL AIRPORT",
+      "state": "NY",
+      "lat": 42.747,
+      "lon": -73.799,
+      "utc_offset_hours": 5,
+      "assigned_ba": "NYIS",
+      "matched_target_bas": [
+        "NYIS"
+      ],
+      "enclosing_hifld_areas": [
+        "NEW YORK INDEPENDENT SYSTEM OPERATOR"
+      ],
+      "assignment_method": "exact_polygon",
+      "boundary_dist_deg": 0.0
+    },
+    "72530094846": {
+      "station_id": "72530094846",
+      "station_name": "CHICAGO OHARE INTERNATIONAL AIRPORT, IL US",
+      "isd_name": "CHICAGO O'HARE INTERNATIONAL AIRPORT",
+      "state": "IL",
+      "lat": 41.96,
+      "lon": -87.932,
+      "utc_offset_hours": 6,
+      "assigned_ba": "PJM",
+      "matched_target_bas": [
+        "PJM"
+      ],
+      "enclosing_hifld_areas": [
+        "PJM INTERCONNECTION, LLC"
+      ],
+      "assignment_method": "exact_polygon",
+      "boundary_dist_deg": 0.0
+    },
+    "72658014922": {
+      "station_id": "72658014922",
+      "station_name": "MINNEAPOLIS ST. PAUL INTERNATIONAL AIRPORT, MN US",
+      "isd_name": "MINNEAPOLIS-ST PAUL INTERNATIONAL AP",
+      "state": "MN",
+      "lat": 44.885,
+      "lon": -93.231,
+      "utc_offset_hours": 6,
+      "assigned_ba": "MISO",
+      "matched_target_bas": [
+        "MISO"
+      ],
+      "enclosing_hifld_areas": [
+        "MIDCONTINENT INDEPENDENT TRANSMISSION SYSTEM OPERATOR, INC.."
+      ],
+      "assignment_method": "exact_polygon",
+      "boundary_dist_deg": 0.0
+    }
+  },
+  "noaa_qc_scrub_counts": {
+    "HourlyDryBulbTemperature": {
+      "star_missing": 22,
+      "suspect_s_flagged": 150,
+      "non_numeric_other": 0,
+      "out_of_bounds": 0
+    },
+    "HourlyDewPointTemperature": {
+      "star_missing": 22,
+      "suspect_s_flagged": 256,
+      "non_numeric_other": 0,
+      "out_of_bounds": 0
+    },
+    "HourlyRelativeHumidity": {
+      "star_missing": 22,
+      "suspect_s_flagged": 0,
+      "non_numeric_other": 0,
+      "out_of_bounds": 0
+    },
+    "HourlyWindSpeed": {
+      "star_missing": 0,
+      "suspect_s_flagged": 3,
+      "non_numeric_other": 0,
+      "out_of_bounds": 0
+    },
+    "HourlyStationPressure": {
+      "star_missing": 0,
+      "suspect_s_flagged": 323,
+      "non_numeric_other": 0,
+      "out_of_bounds": 0
+    }
+  },
+  "noaa_dewpoint_gt_temp_scrubbed": 0,
+  "feature_groups": {
+    "identifiers": [
+      "BALANCING_AUTHORITY_ID",
+      "BA_Name",
+      "BA_Time_Zone",
+      "EIA_Region",
+      "EIA_Region_Name",
+      "UTC_TIMESTAMP",
+      "Local_Timestamp",
+      "Local_Date",
+      "Data_Date_Str",
+      "Hour_Number"
+    ],
+    "targets": [
+      "Net_Load_MW"
+    ],
+    "calendar_and_cyclical": [
+      "Local_Hour",
+      "Day_of_Week",
+      "Day_of_Year",
+      "Month",
+      "Year",
+      "Season",
+      "Is_Weekend",
+      "Hour_Sin",
+      "Hour_Cos",
+      "DOY_Sin",
+      "DOY_Cos"
+    ],
+    "weather_observed": [
+      "Temperature_F",
+      "DewPoint_F",
+      "RelativeHumidity_Pct",
+      "WindSpeed_mph",
+      "Pressure_inHg",
+      "Cooling_Degree_Hours",
+      "Heating_Degree_Hours",
+      "Dew_Point_Depression_F",
+      "Heat_Index_F",
+      "Wind_Chill_F"
+    ],
+    "day_ahead_safe_lags": [
+      "Demand_Forecast_MW",
+      "Net_Load_Lag24",
+      "Net_Load_Lag48",
+      "Net_Load_Lag168",
+      "Demand_Lag24",
+      "Wind_Lag24",
+      "Solar_Lag24",
+      "Temp_Lag24",
+      "Net_Load_Roll24_Mean_Lag24",
+      "Net_Load_Roll24_Std_Lag24",
+      "Net_Load_Roll168_Mean_Lag24"
+    ],
+    "short_horizon_1h_lags": [
+      "Net_Load_Lag1",
+      "Wind_Lag1",
+      "Solar_Lag1",
+      "Temp_Lag1",
+      "Net_Load_Ramp_1h_Lag1"
+    ],
+    "contemporaneous_grid_telemetry_non_forecast": [
+      "Demand_MW",
+      "Wind_MW",
+      "Solar_MW",
+      "Net_Generation_MW",
+      "Interchange_MW",
+      "Fuel_Coal_MW",
+      "Fuel_Gas_MW",
+      "Fuel_Nuclear_MW",
+      "Fuel_Hydro_MW",
+      "Battery_Storage_MW"
+    ],
+    "quality_and_lineage_flags": [
+      "EIA_Adjusted_Used_Flag",
+      "EIA_Outlier_Scrubbed_Flag",
+      "EIA_Imputed_Flag",
+      "BA_Has_Metered_Solar",
+      "Solar_Dropout_Flag",
+      "Weather_Station_Count",
+      "Weather_Interpolated_Flag"
+    ]
+  },
+  "exports": {
+    "clean_csv": "D:\\OneDrive\\Documents\\Graduate School Work\\Purdue\\GRAD 50400\\Group Project\\Datasets\\data\\processed\\integrated_grid_weather_2021_2024_clean.csv",
+    "modeling_csv": "D:\\OneDrive\\Documents\\Graduate School Work\\Purdue\\GRAD 50400\\Group Project\\Datasets\\data\\processed\\integrated_grid_weather_2021_2024_modeling.csv",
+    "parquet_files": []
+  }
+}

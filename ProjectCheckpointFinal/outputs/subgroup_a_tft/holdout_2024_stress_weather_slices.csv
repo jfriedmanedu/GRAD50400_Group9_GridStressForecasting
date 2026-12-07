@@ -1,0 +1,16 @@
+Slice,Model,N_Hours,Mean_Actual_MW,R2,RMSE_MW,NRMSE_Pct,MAE_MW,Bias_MW,Pass_R2_070,Pass_NRMSE_10
+Normal_Net_Load,Global TFT,58616,34823.32,0.9787,3915.54,11.24,2651.73,216.95,True,False
+Normal_Net_Load,Baseline 1 (Lag24),58616,34823.32,0.9612,5280.2,15.16,3537.51,96.56,True,False
+Normal_Net_Load,Baseline 2 (Lag168),58616,34823.32,0.9222,7479.16,21.48,5038.28,338.37,True,False
+High_Net_Load_Q95,Global TFT,2655,57739.22,0.9936,3166.37,5.48,2263.65,-799.13,True,True
+High_Net_Load_Q95,Baseline 1 (Lag24),2655,57739.22,0.9778,5896.24,10.21,3874.78,-1958.85,True,False
+High_Net_Load_Q95,Baseline 2 (Lag168),2655,57739.22,0.8929,12961.94,22.45,8975.08,-7381.18,True,False
+Normal_Weather,Global TFT,56611,34746.33,0.979,3865.13,11.12,2619.47,121.85,True,False
+Normal_Weather,Baseline 1 (Lag24),56611,34746.33,0.9629,5138.4,14.79,3459.87,158.7,True,False
+Normal_Weather,Baseline 2 (Lag168),56611,34746.33,0.9246,7323.28,21.08,4950.79,514.3,True,False
+Extreme_Cold_Q05,Global TFT,2105,44873.44,0.9841,4271.9,9.52,2820.44,-365.19,True,True
+Extreme_Cold_Q05,Baseline 1 (Lag24),2105,44873.44,0.9379,8444.48,18.82,5644.47,-2260.15,True,False
+Extreme_Cold_Q05,Baseline 2 (Lag168),2105,44873.44,0.8584,12747.35,28.41,8622.95,-6774.55,True,False
+Extreme_Heat_Q95,Global TFT,2555,52061.91,0.9899,4013.3,7.71,2824.14,1747.73,True,True
+Extreme_Heat_Q95,Baseline 1 (Lag24),2555,52061.91,0.98,5655.95,10.86,3872.21,-1474.47,True,False
+Extreme_Heat_Q95,Baseline 2 (Lag168),2555,52061.91,0.9151,11650.57,22.38,8114.34,-5721.17,True,False
