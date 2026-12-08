@@ -1,7 +1,8 @@
 # Renewable Energy & Regional Grid Stress Forecasting
 
 **Course:** GRAD 50400: Advanced AI Fundamentals for Technical Professionals (Purdue University, Fall 2026)  
-**Team 9:** Jacob Friedman, Jaime Nunez, Mridul Kumar, and Yida Zhao
+**Team 9:** Jacob Friedman, Jaime Nunez, Mridul Kumar, and Yida Zhao  
+**Final Presentation:** [Watch Recorded Video (Google Drive)](https://drive.google.com/file/d/1uTczcr0JvnK2HuCC2OwDz9ihb-OpxhTk/view?usp=sharing) | [Slide Deck PDF](ProjectCheckpointFinal/FinalProject_Presentation_Group9.pdf)
 
 ---
 
@@ -54,6 +55,7 @@ GRAD50400_Group9_GridStressForecasting/
 ├── ProjectCheckpoint2/
 │   └── ProjectCheckpoint2_Group9.ipynb                         # Checkpoint 2: Sub-Group A/B modeling proposals and coding appendix
 └── ProjectCheckpointFinal/
+    ├── FinalProject_Presentation_Group9.pdf                    # Final 14-slide project presentation deck (PDF)
     ├── Team9_Final_Project_Writeup.ipynb                       # Final Team 9 report (Markdown narrative + embedded figures)
     ├── SubGroupA_ModelingAndEvaluation.ipynb                   # Sub-Group A: Global Temporal Fusion Transformer (regression)
     ├── SubGroupB_ModelingAndEvaluation.ipynb                   # Sub-Group B: Platt-calibrated LightGBM (Q95 classification)
@@ -176,6 +178,10 @@ All exported tables (`.csv`), figures (`fig01_*.png` through `fig13_*.png`), and
 ### 6. Final Team Write-Up (`ProjectCheckpointFinal/Team9_Final_Project_Writeup.ipynb`)
 
 `Team9_Final_Project_Writeup.ipynb` is a 16-cell pure Markdown report synthesizing Steps 1 through 5 across both sub-groups. It contains no executable code cells and embeds images directly via relative `<img src="outputs/...">` tags pointing into `ProjectCheckpointFinal/outputs/final_report_figures/`, `outputs/subgroup_a_tft/`, and `outputs/subgroup_b_lgbm/`. Keep `Team9_Final_Project_Writeup.ipynb` inside `ProjectCheckpointFinal/` alongside `outputs/` when viewing it in VS Code, JupyterLab, or GitHub so every embedded figure renders properly.
+
+### 7. Final Presentation Slides & Recorded Walkthrough
+
+The 14-slide summary deck is stored directly in [`ProjectCheckpointFinal/FinalProject_Presentation_Group9.pdf`](ProjectCheckpointFinal/FinalProject_Presentation_Group9.pdf). Because the full narrated recording is roughly 384 MB, it is hosted externally rather than committed to Git; you can stream or download it directly on Google Drive: [Final Project Presentation Video (Google Drive)](https://drive.google.com/file/d/1uTczcr0JvnK2HuCC2OwDz9ihb-OpxhTk/view?usp=sharing).
 
 ---
 
